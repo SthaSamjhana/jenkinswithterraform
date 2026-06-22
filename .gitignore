@@ -3,3 +3,4 @@
 .terraform.lock.hcl
 .terraform
 .terraform_1.15.4_linux_amd64.zip
+.jenkins-ssh-key.pem
